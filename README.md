@@ -1,4 +1,5 @@
-
+# Merger & Acquisition Model of Guiness Ghana Acquiring FanMilk
+Using cluade cowork assistance to model a comprehensive M & A model between Guiness Ghana & Fanmilk
 
 <img width="1223" height="832" alt="Screenshot 2026-07-03 at 1 27 35 PM" src="https://github.com/user-attachments/assets/de088e65-3745-45ce-ac25-4ca7b8118c6d" />
 
